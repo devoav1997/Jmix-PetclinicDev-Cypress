@@ -1,89 +1,121 @@
-Cypress BDD Automation – Jmix Petclinic
-📌 Deskripsi
+# Cypress BDD Automation – Jmix Petclinic
+
+---
+
+## 📌 Deskripsi
 
 Project ini berisi automation testing menggunakan:
 
-Cypress
-
-Cucumber (BDD)
-
-Cypress Cucumber Preprocessor
-
-Jmix Petclinic Demo
+* Cypress
+* Cucumber (BDD)
+* Cypress Cucumber Preprocessor
+* Jmix Petclinic Demo
 
 Testing mencakup:
 
-Login Testing
+* Login Testing
+* Create Pet Testing
+* UI Validation
+* Form Validation
 
-Create Pet Testing
+---
 
-UI Validation
-
-Form Validation
-
-
-
-⚙️ Persyaratan (Requirements)
+## ⚙️ Persyaratan (Requirements)
 
 Pastikan sudah install:
 
-1️⃣ Node.js
+### 1️⃣ Node.js
 
 Minimal:
 
+```
 Node.js >= 18
-
+```
 
 Cek versi:
 
+```bash
 node -v
 npm -v
+```
 
-2️⃣ NPM / Yarn
+---
 
-Biasanya sudah ikut Node.js
+### 2️⃣ NPM / Yarn
 
-3️⃣ Cypress
+Biasanya sudah ikut Node.js.
 
-Install via project dependency.
+---
 
-4️⃣ Browser
+### 3️⃣ Cypress
+
+Install via dependency project.
+
+---
+
+### 4️⃣ Browser
 
 Support:
 
-Chrome (Recommended)
+* Chrome (Recommended)
+* Edge
+* Electron (Default Cypress)
 
-Edge
+---
 
-Electron (Default Cypress)
-
-📦 Install Dependency
+## 📦 Install Dependency
 
 Clone project lalu jalankan:
 
+```bash
 npm install
-
+```
 
 Jika Cypress belum terinstall:
 
+```bash
 npx cypress install
+```
 
-🚀 Cara Menjalankan Automation
-▶️ Open Cypress UI Mode
+---
+
+## 🚀 Cara Menjalankan Automation
+
+---
+
+### ▶️ Open Cypress UI Mode
+
+```bash
 npx cypress open
-
+```
 
 Lalu pilih:
 
+```
 E2E Testing → Browser → Run Spec
+```
 
-▶️ Run Headless Mode
+---
+
+### ▶️ Run Headless Mode
+
+```bash
 npx cypress run
+```
 
-▶️ Run Specific Feature
+---
+
+### ▶️ Run Specific Feature
+
+```bash
 npx cypress run --spec "cypress/e2e/features/create_pet.feature"
+```
 
-📂 Struktur Project
+---
+
+## 📂 Struktur Project
+
+```
 cypress/
  ├ e2e/
  │ ├ features/
@@ -97,46 +129,84 @@ cypress/
  ├ support/
  │ ├ commands.js
  │ ├ e2e.js
+```
 
-🧾 Feature Yang Diuji
-🔐 Login Feature
+---
 
-Login berhasil
+## 🧾 Feature Yang Diuji
 
-Login gagal
+---
 
-Username kosong
+### 🔐 Login Feature
 
-Password kosong
+* Login berhasil
+* Login gagal
+* Username kosong
+* Password kosong
+* Password masking
+* Toggle password
+* Remember me (demo skip)
 
-Password masking
+---
 
-Toggle password
+### 🐾 Create Pet Feature
 
-Remember me (demo skip)
+* Open Create Form
+* Create Pet Success
+* Cancel Create Pet
 
-🐾 Create Pet Feature
+---
 
-Open Create Form
-
-Create Pet Success
-
-Cancel Create Pet
-
-🌐 Base URL
+## 🌐 Base URL
 
 Default:
 
+```
 https://demo.jmix.io/petclinic/login
-
+```
 
 Biasanya diset di:
 
+```
 cypress.config.js
+```
 
-🛠 Tips Jika Error
-❌ Cypress Not Installed
+---
 
-Run:
+## 🛠 Tips Jika Error
 
+---
+
+### ❌ Cypress Not Installed
+
+Jalankan:
+
+```bash
 npx cypress install
+```
+
+---
+
+### ❌ Node Version Tidak Support
+
+Cek:
+
+```bash
+node -v
+```
+
+Upgrade jika < 18.
+
+---
+
+### ❌ Dependency Error
+
+Hapus dan install ulang:
+
+```bash
+rm -rf node_modules
+npm install
+```
+
+---
+
